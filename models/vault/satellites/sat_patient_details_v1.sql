@@ -8,8 +8,8 @@
 {{
   automate_dv.sat(
     src_pk='patient_hk',
-    src_hashdiff='patient_hashdiff',
-    src_payload=['first_name', 'last_name', 'dob', 'gender', 'city', 'state'],
+    src_hashdiff='patient_hashdiff_v1',
+    src_payload=['first_name', 'last_name', 'dob', 'gender', 'city', 'state', 'effective_date'],
     src_eff='effective_from',
     src_ldts='load_datetime',
     src_source='record_source',

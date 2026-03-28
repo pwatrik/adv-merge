@@ -2,11 +2,11 @@
 source_model: 'stg_raw_patients'
 derived_columns:
   record_source: "'seed.patients'"
-  load_datetime: current_timestamp
-  effective_from: current_timestamp
+  load_datetime: effective_date
+  effective_from: effective_date
 hashed_columns:
   patient_hk: patient_id
-  patient_hashdiff:
+  patient_hashdiff_v1:
     is_hashdiff: true
     columns:
       - first_name
@@ -15,6 +15,16 @@ hashed_columns:
       - gender
       - city
       - state
+  patient_hashdiff_v2:
+    is_hashdiff: true
+    columns:
+      - first_name
+      - last_name
+      - dob
+      - gender
+      - city
+      - state
+      - sourced_market
 {%- endset -%}
 
 {% set metadata_dict = fromyaml(yaml_metadata) %}

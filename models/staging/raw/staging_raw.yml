@@ -2,11 +2,25 @@ version: 2
 
 models:
   - name: stg_raw_patients
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - patient_id
+              - effective_date
     columns:
       - name: patient_id
         tests:
           - not_null
-          - unique
+      - name: effective_date
+        tests:
+          - not_null
+      - name: sourced_market
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [0, 1]
 
   - name: stg_raw_encounters
     columns:

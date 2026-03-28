@@ -22,5 +22,6 @@ models:
           - not_null
           - unique
 
-  - name: sat_patient_details
+  - name: sat_patient_details_v1
+  - name: sat_patient_details_v2
   - name: sat_encounter_details

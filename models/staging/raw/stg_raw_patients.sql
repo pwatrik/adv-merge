@@ -5,5 +5,7 @@ select
   cast(dob as date) as dob,
   cast(gender as varchar) as gender,
   cast(city as varchar) as city,
-  cast(state as varchar) as state
+  cast(state as varchar) as state,
+  cast(effective_date as date) as effective_date,
+  cast(sourced_market as integer) as sourced_market
 from {{ ref('patients') }}
