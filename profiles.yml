@@ -1,0 +1,7 @@
+adv_merge:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: adv_merge.duckdb
+      threads: 4

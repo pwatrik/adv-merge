@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: hub_patient
+    columns:
+      - name: patient_hk
+        tests:
+          - not_null
+          - unique
+
+  - name: hub_encounter
+    columns:
+      - name: encounter_hk
+        tests:
+          - not_null
+          - unique
+
+  - name: link_encounter_patient
+    columns:
+      - name: encounter_patient_lk
+        tests:
+          - not_null
+          - unique
+
+  - name: sat_patient_details
+  - name: sat_encounter_details

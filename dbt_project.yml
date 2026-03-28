@@ -1,0 +1,26 @@
+name: adv_merge
+version: 1.0.0
+config-version: 2
+
+profile: adv_merge
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  adv_merge:
+    staging:
+      +materialized: view
+    vault:
+      +materialized: incremental
+    marts:
+      +materialized: view
+
+seeds:
+  adv_merge:
+    +quote_columns: false
+    +schema: raw

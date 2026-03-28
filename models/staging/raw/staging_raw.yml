@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_raw_patients
+    columns:
+      - name: patient_id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_raw_encounters
+    columns:
+      - name: encounter_id
+        tests:
+          - not_null
+          - unique
+      - name: patient_id
+        tests:
+          - not_null

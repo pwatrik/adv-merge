@@ -1,0 +1,11 @@
+patient_id,first_name,last_name,dob,gender,city,state
+P001,Ava,Martinez,1987-02-14,F,Boston,MA
+P002,Liam,Nguyen,1979-09-03,M,Seattle,WA
+P003,Noah,Carter,1993-11-21,M,Denver,CO
+P004,Emma,Patel,1985-05-18,F,Austin,TX
+P005,Sophia,Johnson,1990-01-30,F,Chicago,IL
+P006,Mason,Brown,1974-07-09,M,Phoenix,AZ
+P007,Isabella,Garcia,2000-12-12,F,Miami,FL
+P008,James,Lee,1968-04-27,M,Portland,OR
+P009,Olivia,Adams,1996-08-16,F,Atlanta,GA
+P010,Benjamin,Clark,1982-03-05,M,San Diego,CA

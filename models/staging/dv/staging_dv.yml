@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_dv_patients
+    columns:
+      - name: patient_hk
+        tests:
+          - not_null
+
+  - name: stg_dv_encounters
+    columns:
+      - name: encounter_hk
+        tests:
+          - not_null
+      - name: encounter_patient_lk
+        tests:
+          - not_null
