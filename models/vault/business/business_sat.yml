@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: sat_patient_details
+    description: Canonical patient satellite that merges versioned raw satellites with v2 precedence.
+    columns:
+      - name: patient_hk
+        tests:
+          - not_null
+      - name: load_datetime
+        tests:
+          - not_null
+      - name: effective_from
+        tests:
+          - not_null
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - patient_hk
+              - load_datetime
+              - effective_from

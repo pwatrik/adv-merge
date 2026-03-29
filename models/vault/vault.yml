@@ -23,5 +23,7 @@ models:
           - unique
 
   - name: sat_patient_details_v1
+    description: Internal raw satellite version without sourced_market in hashdiff/payload.
   - name: sat_patient_details_v2
+    description: Internal raw satellite version with sourced_market in hashdiff/payload.
   - name: sat_encounter_details

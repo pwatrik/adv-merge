@@ -12,7 +12,7 @@ with latest_patient_sat as (
       sourced_market,
       load_datetime,
       row_number() over (partition by patient_hk order by load_datetime desc) as rn
-    from {{ ref('sat_patient_details_v2') }}
+    from {{ ref('sat_patient_details') }}
   ) x
   where rn = 1
 )
